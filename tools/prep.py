@@ -27,6 +27,7 @@ face.resize((64, 64), Image.LANCZOS).save('favicon.png', optimize=True)
 
 # --- обложки ---
 covers = {
+    'spirogyra': 'src-spirogyra.webp',
     'saint-s': 'src-saint-s.png',
     'hava-nagila': 'src-hava.png',
     'ytsuken': 'src-ytsuken.jpg',
